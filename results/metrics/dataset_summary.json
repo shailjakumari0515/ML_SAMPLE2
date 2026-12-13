@@ -1,0 +1,305 @@
+{
+  "total_records": 4240,
+  "num_features": 15,
+  "feature_names": [
+    "male",
+    "age",
+    "education",
+    "currentSmoker",
+    "cigsPerDay",
+    "BPMeds",
+    "prevalentStroke",
+    "prevalentHyp",
+    "diabetes",
+    "totChol",
+    "sysBP",
+    "diaBP",
+    "BMI",
+    "heartRate",
+    "glucose"
+  ],
+  "target_name": "TenYearCHD",
+  "duplicate_records": 0,
+  "total_missing_cells": 645,
+  "rows_with_any_missing": 582,
+  "complete_case_rows": 3658,
+  "dtypes": {
+    "male": "int64",
+    "age": "int64",
+    "education": "float64",
+    "currentSmoker": "int64",
+    "cigsPerDay": "float64",
+    "BPMeds": "float64",
+    "prevalentStroke": "int64",
+    "prevalentHyp": "int64",
+    "diabetes": "int64",
+    "totChol": "float64",
+    "sysBP": "float64",
+    "diaBP": "float64",
+    "BMI": "float64",
+    "heartRate": "float64",
+    "glucose": "float64",
+    "TenYearCHD": "int64"
+  },
+  "missing_summary": [
+    {
+      "feature": "male",
+      "role": "Categorical",
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "age",
+      "role": "Numerical",
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "education",
+      "role": "Categorical",
+      "dtype": "float64",
+      "missing_count": 105,
+      "missing_pct": 2.48,
+      "non_null_count": 4135
+    },
+    {
+      "feature": "currentSmoker",
+      "role": "Categorical",
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "cigsPerDay",
+      "role": "Numerical",
+      "dtype": "float64",
+      "missing_count": 29,
+      "missing_pct": 0.68,
+      "non_null_count": 4211
+    },
+    {
+      "feature": "BPMeds",
+      "role": "Categorical",
+      "dtype": "float64",
+      "missing_count": 53,
+      "missing_pct": 1.25,
+      "non_null_count": 4187
+    },
+    {
+      "feature": "prevalentStroke",
+      "role": "Categorical",
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "prevalentHyp",
+      "role": "Categorical",
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "diabetes",
+      "role": "Categorical",
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "totChol",
+      "role": "Numerical",
+      "dtype": "float64",
+      "missing_count": 50,
+      "missing_pct": 1.18,
+      "non_null_count": 4190
+    },
+    {
+      "feature": "sysBP",
+      "role": "Numerical",
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "diaBP",
+      "role": "Numerical",
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    },
+    {
+      "feature": "BMI",
+      "role": "Numerical",
+      "dtype": "float64",
+      "missing_count": 19,
+      "missing_pct": 0.45,
+      "non_null_count": 4221
+    },
+    {
+      "feature": "heartRate",
+      "role": "Numerical",
+      "dtype": "float64",
+      "missing_count": 1,
+      "missing_pct": 0.02,
+      "non_null_count": 4239
+    },
+    {
+      "feature": "glucose",
+      "role": "Numerical",
+      "dtype": "float64",
+      "missing_count": 388,
+      "missing_pct": 9.15,
+      "non_null_count": 3852
+    },
+    {
+      "feature": "TenYearCHD",
+      "role": "Target",
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "non_null_count": 4240
+    }
+  ],
+  "target_distribution": {
+    "negative_count": 3596,
+    "positive_count": 644,
+    "negative_pct": 84.81,
+    "positive_pct": 15.19
+  },
+  "invalid_measurements": {
+    "negative_values_total": 0,
+    "negative_values_by_col": {
+      "male": 0,
+      "age": 0,
+      "education": 0,
+      "currentSmoker": 0,
+      "cigsPerDay": 0,
+      "BPMeds": 0,
+      "prevalentStroke": 0,
+      "prevalentHyp": 0,
+      "diabetes": 0,
+      "totChol": 0,
+      "sysBP": 0,
+      "diaBP": 0,
+      "BMI": 0,
+      "heartRate": 0,
+      "glucose": 0,
+      "TenYearCHD": 0
+    },
+    "sysBP_less_or_equal_diaBP": 0,
+    "nonsmoker_with_positive_cigsPerDay": 0,
+    "smoker_with_zero_cigsPerDay": 0,
+    "invalid_binary_codes": {
+      "male": 0,
+      "currentSmoker": 0,
+      "BPMeds": 0,
+      "prevalentStroke": 0,
+      "prevalentHyp": 0,
+      "diabetes": 0,
+      "TenYearCHD": 0
+    },
+    "invalid_education_codes": 0,
+    "any_structural_invalid_found": false
+  },
+  "numeric_summary_records": [
+    {
+      "feature": "age",
+      "count": 4240.0,
+      "mean": 49.58018867924528,
+      "std": 8.57294217547334,
+      "min": 32.0,
+      "25%": 42.0,
+      "50%": 49.0,
+      "75%": 56.0,
+      "max": 70.0
+    },
+    {
+      "feature": "cigsPerDay",
+      "count": 4211.0,
+      "mean": 9.005936832106388,
+      "std": 11.922461800609083,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 20.0,
+      "max": 70.0
+    },
+    {
+      "feature": "totChol",
+      "count": 4190.0,
+      "mean": 236.69952267303103,
+      "std": 44.59128386860701,
+      "min": 107.0,
+      "25%": 206.0,
+      "50%": 234.0,
+      "75%": 263.0,
+      "max": 696.0
+    },
+    {
+      "feature": "sysBP",
+      "count": 4240.0,
+      "mean": 132.35459905660377,
+      "std": 22.033299608849184,
+      "min": 83.5,
+      "25%": 117.0,
+      "50%": 128.0,
+      "75%": 144.0,
+      "max": 295.0
+    },
+    {
+      "feature": "diaBP",
+      "count": 4240.0,
+      "mean": 82.89775943396226,
+      "std": 11.91039448330595,
+      "min": 48.0,
+      "25%": 75.0,
+      "50%": 82.0,
+      "75%": 90.0,
+      "max": 142.5
+    },
+    {
+      "feature": "BMI",
+      "count": 4221.0,
+      "mean": 25.80080075811419,
+      "std": 4.079840168944382,
+      "min": 15.54,
+      "25%": 23.07,
+      "50%": 25.4,
+      "75%": 28.04,
+      "max": 56.8
+    },
+    {
+      "feature": "heartRate",
+      "count": 4239.0,
+      "mean": 75.87898089171975,
+      "std": 12.025347984469386,
+      "min": 44.0,
+      "25%": 68.0,
+      "50%": 75.0,
+      "75%": 83.0,
+      "max": 143.0
+    },
+    {
+      "feature": "glucose",
+      "count": 3852.0,
+      "mean": 81.96365524402907,
+      "std": 23.954334811344744,
+      "min": 40.0,
+      "25%": 71.0,
+      "50%": 78.0,
+      "75%": 87.0,
+      "max": 394.0
+    }
+  ]
+}

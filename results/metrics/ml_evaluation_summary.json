@@ -1,0 +1,114 @@
+{
+  "final_algorithm": "Logistic Regression",
+  "best_hyperparameters": {
+    "C": 0.1
+  },
+  "optimized_models_best_params": {
+    "Logistic Regression": {
+      "C": 0.1
+    },
+    "Random Forest": {
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "min_samples_leaf": 10,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "colsample_bytree": 0.7,
+      "learning_rate": 0.02,
+      "max_depth": 2,
+      "min_child_weight": 15,
+      "n_estimators": 250,
+      "reg_lambda": 2.0
+    }
+  },
+  "selection_reason": "Logistic Regression achieved the highest 5-fold stratified training CV ROC-AUC (0.7275) and PR-AUC (0.3513) among the three optimized models evaluated on the statistically selected feature set.",
+  "selected_features": [
+    "age",
+    "sysBP",
+    "diaBP",
+    "prevalentHyp",
+    "totChol",
+    "BMI",
+    "BPMeds",
+    "diabetes",
+    "glucose",
+    "education",
+    "prevalentStroke",
+    "male"
+  ],
+  "num_total_features": 15,
+  "num_selected_features": 12,
+  "feature_reduction_pct": 20.0,
+  "feature_selection_impact_on_cv_roc_auc": "maintained",
+  "cv_roc_auc_delta_same_algorithm": -0.0048,
+  "baseline_best_cv_roc_auc": 0.7323,
+  "final_cv_roc_auc": 0.7275,
+  "final_cv_pr_auc": 0.3513,
+  "use_calibration": true,
+  "calibration_method": "Sigmoid (Platt Scaling, 5-fold CV on training set)",
+  "classification_threshold": 0.2,
+  "threshold_rationale": "Threshold 0.20 selected by maximizing F1-score on training out-of-fold calibrated probabilities.",
+  "brier_score_train_cv_uncalibrated": 0.2103,
+  "brier_score_train_cv_calibrated": 0.1166,
+  "brier_score_test_uncalibrated": 0.2144,
+  "brier_score_test_calibrated": 0.1214,
+  "final_test_metrics_active": {
+    "accuracy": 0.7347,
+    "precision": 0.2692,
+    "recall": 0.4341,
+    "f1_score": 0.3323,
+    "roc_auc": 0.6881,
+    "pr_auc": 0.2851
+  },
+  "final_test_metrics_base_05": {
+    "accuracy": 0.6498,
+    "precision": 0.2375,
+    "recall": 0.5891,
+    "f1_score": 0.3385,
+    "roc_auc": 0.6882,
+    "pr_auc": 0.2897
+  },
+  "confusion_matrix_test": [
+    [
+      567,
+      152
+    ],
+    [
+      73,
+      56
+    ]
+  ],
+  "encoded_feature_names": [
+    "age",
+    "sysBP",
+    "diaBP",
+    "totChol",
+    "BMI",
+    "glucose",
+    "prevalentHyp",
+    "BPMeds",
+    "diabetes",
+    "prevalentStroke",
+    "male",
+    "education_2.0",
+    "education_3.0",
+    "education_4.0"
+  ],
+  "encoded_to_original": {
+    "age": "age",
+    "sysBP": "sysBP",
+    "diaBP": "diaBP",
+    "totChol": "totChol",
+    "BMI": "BMI",
+    "glucose": "glucose",
+    "prevalentHyp": "prevalentHyp",
+    "BPMeds": "BPMeds",
+    "diabetes": "diabetes",
+    "prevalentStroke": "prevalentStroke",
+    "male": "male",
+    "education_2.0": "education",
+    "education_3.0": "education",
+    "education_4.0": "education"
+  }
+}

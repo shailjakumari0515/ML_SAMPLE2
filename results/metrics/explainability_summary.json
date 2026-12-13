@@ -1,0 +1,20 @@
+{
+  "algorithm": "Logistic Regression",
+  "explainer_type": "LinearExplainer",
+  "explained_output_scale": "Log-odds (linear predictor margin of the uncalibrated balanced Logistic Regression model)",
+  "base_value": -0.12602687431216497,
+  "use_calibration": true,
+  "calibration_alignment_note": "SHAP values explain the Log-odds (linear predictor margin of the uncalibrated balanced Logistic Regression model). The final displayed prediction applies Sigmoid (Platt Scaling, 5-fold CV on training set) (a strictly monotonic transformation of the base model score) to map model output onto calibrated 10-year CHD probabilities.",
+  "num_explained_samples": 848,
+  "top_features_by_shap": [
+    "age",
+    "male",
+    "sysBP",
+    "totChol",
+    "education"
+  ],
+  "stat_vs_shap_rank_spearman": 0.2867,
+  "stat_vs_shap_rank_p_value": 0.36625146058358227,
+  "sample_high_risk_index": 792,
+  "sample_low_risk_index": 479
+}

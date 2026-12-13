@@ -1,0 +1,26 @@
+{
+  "frozen": true,
+  "final_algorithm": "Logistic Regression",
+  "selected_features": [
+    "age",
+    "sysBP",
+    "diaBP",
+    "prevalentHyp",
+    "totChol",
+    "BMI",
+    "BPMeds",
+    "diabetes",
+    "glucose",
+    "education",
+    "prevalentStroke",
+    "male"
+  ],
+  "classification_threshold": 0.2,
+  "use_calibration": true,
+  "artifacts_sha256": {
+    "final_model.joblib": "68c6b27a9d9ea1d4bd636876dece83947428e12d2a6fc7f15b7ad8b9e111e993",
+    "calibrated_model.joblib": "95e7b93b99f4f665d79dbfb40a9094cd78547a97b92b3d836d6663c0fb68526b",
+    "preprocessor.joblib": "dde7b66bdead1818f4e84b2d3eaed968462e2bbf8df0b0a369e8eddc45563ed5",
+    "model_bundle.joblib": "2d179b534006614b3a9bbc6123998dcc2862dc3fccc1892a1924cb5840432af4"
+  }
+}

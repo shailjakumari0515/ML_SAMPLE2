@@ -1,0 +1,17 @@
+feature,role,dtype,missing_count,missing_pct,non_null_count
+male,Categorical,int64,0,0.0,4240
+age,Numerical,int64,0,0.0,4240
+education,Categorical,float64,105,2.48,4135
+currentSmoker,Categorical,int64,0,0.0,4240
+cigsPerDay,Numerical,float64,29,0.68,4211
+BPMeds,Categorical,float64,53,1.25,4187
+prevalentStroke,Categorical,int64,0,0.0,4240
+prevalentHyp,Categorical,int64,0,0.0,4240
+diabetes,Categorical,int64,0,0.0,4240
+totChol,Numerical,float64,50,1.18,4190
+sysBP,Numerical,float64,0,0.0,4240
+diaBP,Numerical,float64,0,0.0,4240
+BMI,Numerical,float64,19,0.45,4221
+heartRate,Numerical,float64,1,0.02,4239
+glucose,Numerical,float64,388,9.15,3852
+TenYearCHD,Target,int64,0,0.0,4240

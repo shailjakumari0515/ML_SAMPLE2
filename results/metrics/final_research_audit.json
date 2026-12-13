@@ -1,0 +1,372 @@
+{
+  "objective_1_audit": {
+    "recalculation_matches_saved_table": true,
+    "original_features": 15,
+    "selected_count": 12,
+    "rejected_count": 3,
+    "feature_reduction_pct": 20.0,
+    "selected_features": [
+      "age",
+      "sysBP",
+      "diaBP",
+      "prevalentHyp",
+      "totChol",
+      "BMI",
+      "BPMeds",
+      "diabetes",
+      "glucose",
+      "education",
+      "prevalentStroke",
+      "male"
+    ],
+    "rejected_features": [
+      "cigsPerDay",
+      "heartRate",
+      "currentSmoker"
+    ],
+    "baseline_cv_roc_auc_15_features": 0.7312,
+    "selected_cv_roc_auc_12_features": 0.7223,
+    "selected_cv_pr_auc": 0.3439,
+    "selected_cv_recall": 0.6718
+  },
+  "objective_2_audit": {
+    "converged": true,
+    "pseudo_r2_mcfadden": 0.1222,
+    "max_vif": 3.785,
+    "significant_positive_adjusted_associations": [
+      "male",
+      "age",
+      "cigsPerDay",
+      "prevalentStroke",
+      "sysBP",
+      "glucose"
+    ],
+    "significant_negative_adjusted_associations": []
+  },
+  "objective_3_audit": {
+    "dummy_classifier_test_comparison": {
+      "most_frequent": {
+        "threshold": 0.5,
+        "accuracy": 0.8479,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1_score": 0.0,
+        "roc_auc": 0.5,
+        "pr_auc": 0.1521,
+        "brier_score": 0.1521,
+        "confusion_matrix": {
+          "tn": 719,
+          "fp": 0,
+          "fn": 129,
+          "tp": 0
+        }
+      },
+      "stratified": {
+        "threshold": 0.5,
+        "accuracy": 0.7323,
+        "balanced_accuracy": 0.4955,
+        "precision": 0.1449,
+        "recall": 0.155,
+        "specificity": 0.8359,
+        "f1_score": 0.1498,
+        "roc_auc": 0.4955,
+        "pr_auc": 0.151,
+        "brier_score": 0.2677,
+        "confusion_matrix": {
+          "tn": 601,
+          "fp": 118,
+          "fn": 109,
+          "tp": 20
+        }
+      }
+    },
+    "training_oof_validation": {
+      "uncalibrated_oof_at_0_50": {
+        "threshold": 0.5,
+        "accuracy": 0.6745,
+        "balanced_accuracy": 0.6758,
+        "precision": 0.2712,
+        "recall": 0.6777,
+        "specificity": 0.674,
+        "f1_score": 0.3873,
+        "roc_auc": 0.7255,
+        "pr_auc": 0.3373,
+        "brier_score": 0.2104,
+        "confusion_matrix": {
+          "tn": 1939,
+          "fp": 938,
+          "fn": 166,
+          "tp": 349
+        }
+      },
+      "calibrated_oof_f1_optimal_threshold": 0.2,
+      "calibrated_oof_at_f1_optimal": {
+        "threshold": 0.2,
+        "accuracy": 0.7491,
+        "balanced_accuracy": 0.664,
+        "precision": 0.3121,
+        "recall": 0.5417,
+        "specificity": 0.7862,
+        "f1_score": 0.396,
+        "roc_auc": 0.7259,
+        "pr_auc": 0.3371,
+        "brier_score": 0.1166,
+        "confusion_matrix": {
+          "tn": 2262,
+          "fp": 615,
+          "fn": 236,
+          "tp": 279
+        }
+      },
+      "calibrated_oof_youden_optimal_threshold": 0.16,
+      "calibrated_oof_at_youden_optimal": {
+        "threshold": 0.16,
+        "accuracy": 0.6881,
+        "balanced_accuracy": 0.6758,
+        "precision": 0.2776,
+        "recall": 0.6583,
+        "specificity": 0.6934,
+        "f1_score": 0.3906,
+        "roc_auc": 0.7259,
+        "pr_auc": 0.3371,
+        "brier_score": 0.1166,
+        "confusion_matrix": {
+          "tn": 1995,
+          "fp": 882,
+          "fn": 176,
+          "tp": 339
+        }
+      }
+    },
+    "untouched_test_evaluation": {
+      "uncalibrated_at_0_50": {
+        "threshold": 0.5,
+        "accuracy": 0.6498,
+        "balanced_accuracy": 0.6249,
+        "precision": 0.2375,
+        "recall": 0.5891,
+        "specificity": 0.6606,
+        "f1_score": 0.3385,
+        "roc_auc": 0.6882,
+        "pr_auc": 0.2897,
+        "brier_score": 0.2144,
+        "confusion_matrix": {
+          "tn": 475,
+          "fp": 244,
+          "fn": 53,
+          "tp": 76
+        }
+      },
+      "calibrated_at_frozen_threshold": {
+        "threshold": 0.2,
+        "accuracy": 0.7347,
+        "balanced_accuracy": 0.6114,
+        "precision": 0.2692,
+        "recall": 0.4341,
+        "specificity": 0.7886,
+        "f1_score": 0.3323,
+        "roc_auc": 0.6881,
+        "pr_auc": 0.2851,
+        "brier_score": 0.1214,
+        "confusion_matrix": {
+          "tn": 567,
+          "fp": 152,
+          "fn": 73,
+          "tp": 56
+        }
+      },
+      "calibrated_at_youden_oof_threshold": {
+        "threshold": 0.16,
+        "accuracy": 0.6557,
+        "balanced_accuracy": 0.622,
+        "precision": 0.2379,
+        "recall": 0.5736,
+        "specificity": 0.6704,
+        "f1_score": 0.3364,
+        "roc_auc": 0.6881,
+        "pr_auc": 0.2851,
+        "brier_score": 0.1214,
+        "confusion_matrix": {
+          "tn": 482,
+          "fp": 237,
+          "fn": 55,
+          "tp": 74
+        }
+      }
+    },
+    "independent_nested_5x3_cv_full_cohort": {
+      "roc_auc_mean": 0.7171,
+      "roc_auc_std": 0.0252,
+      "pr_auc_mean": 0.3384,
+      "balanced_accuracy_mean": 0.6726,
+      "recall_mean": 0.6753,
+      "precision_mean": 0.2684,
+      "f1_score_mean": 0.3838
+    }
+  },
+  "objective_4_audit": {
+    "algorithm": "Logistic Regression",
+    "explainer_type": "LinearExplainer",
+    "explained_scale": "Log-odds (linear predictor margin of the uncalibrated balanced Logistic Regression model)",
+    "top_features_by_shap": [
+      "age",
+      "male",
+      "sysBP",
+      "totChol",
+      "education"
+    ],
+    "stat_vs_shap_rank_spearman": 0.2867
+  },
+  "figure_audit_300dpi": {
+    "statistical_feature_ranking.png": {
+      "exists": true,
+      "size_px": [
+        2730,
+        1770
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 303109
+    },
+    "feature_count_vs_performance.png": {
+      "exists": true,
+      "size_px": [
+        2610,
+        1530
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 177779
+    },
+    "adjusted_odds_ratio_forest_plot.png": {
+      "exists": true,
+      "size_px": [
+        2951,
+        2010
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 383575
+    },
+    "all_vs_selected_performance.png": {
+      "exists": true,
+      "size_px": [
+        3420,
+        1483
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 173952
+    },
+    "roc_curve.png": {
+      "exists": true,
+      "size_px": [
+        2250,
+        1770
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 237843
+    },
+    "shap_beeswarm.png": {
+      "exists": true,
+      "size_px": [
+        2292,
+        1860
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 227913
+    },
+    "shap_waterfall_sample.png": {
+      "exists": true,
+      "size_px": [
+        2387,
+        2220
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 196462
+    },
+    "shap_feature_importance.png": {
+      "exists": true,
+      "size_px": [
+        2370,
+        2220
+      ],
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "bytes": 153018
+    }
+  },
+  "prediction_verification": {
+    "low_risk_profile": {
+      "probability": 0.0354,
+      "probability_pct": 3.54,
+      "predicted_class": 0,
+      "predicted_label": "10-Year CHD Negative (Below Threshold)",
+      "top_contributor": "age",
+      "top_shap_value": -0.7672
+    },
+    "moderate_risk_profile": {
+      "probability": 0.1699,
+      "probability_pct": 16.99,
+      "predicted_class": 0,
+      "predicted_label": "10-Year CHD Negative (Below Threshold)",
+      "top_contributor": "male",
+      "top_shap_value": 0.3042
+    },
+    "high_risk_profile": {
+      "probability": 0.772,
+      "probability_pct": 77.2,
+      "predicted_class": 1,
+      "predicted_label": "10-Year CHD Positive (Above Threshold)",
+      "top_contributor": "age",
+      "top_shap_value": 0.9596
+    }
+  },
+  "model_freeze_manifest": {
+    "frozen": true,
+    "final_algorithm": "Logistic Regression",
+    "selected_features": [
+      "age",
+      "sysBP",
+      "diaBP",
+      "prevalentHyp",
+      "totChol",
+      "BMI",
+      "BPMeds",
+      "diabetes",
+      "glucose",
+      "education",
+      "prevalentStroke",
+      "male"
+    ],
+    "classification_threshold": 0.2,
+    "use_calibration": true,
+    "artifacts_sha256": {
+      "final_model.joblib": "68c6b27a9d9ea1d4bd636876dece83947428e12d2a6fc7f15b7ad8b9e111e993",
+      "calibrated_model.joblib": "95e7b93b99f4f665d79dbfb40a9094cd78547a97b92b3d836d6663c0fb68526b",
+      "preprocessor.joblib": "dde7b66bdead1818f4e84b2d3eaed968462e2bbf8df0b0a369e8eddc45563ed5",
+      "model_bundle.joblib": "2d179b534006614b3a9bbc6123998dcc2862dc3fccc1892a1924cb5840432af4"
+    }
+  }
+}

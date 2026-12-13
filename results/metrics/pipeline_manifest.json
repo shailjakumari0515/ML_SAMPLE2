@@ -1,0 +1,20 @@
+{
+  "dataset_path": "C:\\Users\\SHAILJA KUMARI\\Desktop\\ML_MODEL1\\data\\framingham.csv",
+  "selected_features": [
+    "age",
+    "sysBP",
+    "diaBP",
+    "prevalentHyp",
+    "totChol",
+    "BMI",
+    "BPMeds",
+    "diabetes",
+    "glucose",
+    "education",
+    "prevalentStroke",
+    "male"
+  ],
+  "final_algorithm": "Logistic Regression",
+  "classification_threshold": 0.2,
+  "use_calibration": true
+}

@@ -1,0 +1,38 @@
+{
+  "alpha": 0.05,
+  "roc_auc_tolerance": 0.01,
+  "total_features": 15,
+  "num_significant_features": 13,
+  "optimal_num_features": 12,
+  "feature_reduction_pct": 20.0,
+  "reduced_criterion_met": true,
+  "selected_features": [
+    "age",
+    "sysBP",
+    "diaBP",
+    "prevalentHyp",
+    "totChol",
+    "BMI",
+    "BPMeds",
+    "diabetes",
+    "glucose",
+    "education",
+    "prevalentStroke",
+    "male"
+  ],
+  "rejected_features": [
+    "cigsPerDay",
+    "heartRate",
+    "currentSmoker"
+  ],
+  "selected_cv_roc_auc": 0.7222800525303692,
+  "selected_cv_pr_auc": 0.34386901642963796,
+  "selected_cv_recall": 0.6718446601941748,
+  "selection_outcome_note": "Reduced statistically screened subset (k=12) achieved CV ROC-AUC 0.7223, within 0.01 of the full-feature baseline (0.7312).",
+  "cv_evaluator": "Stratified 5-Fold LogisticRegression(class_weight='balanced')",
+  "baseline_num_features": 15,
+  "baseline_cv_roc_auc": 0.7312260212935603,
+  "baseline_cv_pr_auc": 0.3575156108296216,
+  "baseline_cv_recall": 0.6932038834951457,
+  "mean_fold_significant_count": 12.4
+}

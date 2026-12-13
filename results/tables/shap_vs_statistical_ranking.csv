@@ -1,0 +1,13 @@
+feature,mean_abs_shap,mean_signed_shap,value_shap_spearman,statistical_rank,statistical_effect_size,statistical_adj_p_value,direction_explanation,shap_rank,rank_difference_stat_minus_shap
+age,0.4618631643698491,-0.07368213340026401,1.0,1,0.37958634094981636,7.988233942760822e-42,Higher age values generally increase predicted CHD output; lower values decrease it.,1,0
+male,0.2727882046081805,-0.01017574364392061,1.0,12,0.07510489076070018,2.0315440953429357e-05,Higher male values generally increase predicted CHD output; lower values decrease it.,2,10
+sysBP,0.22037820879667352,-0.04396983192462614,1.0,2,0.32013322939550704,3.555623675957153e-30,Higher sysBP values generally increase predicted CHD output; lower values decrease it.,3,-1
+totChol,0.09365324282547263,-0.003914157997776972,1.0,5,0.13799849854841217,1.5256993337998882e-06,Higher totChol values generally increase predicted CHD output; lower values decrease it.,4,1
+education,0.0870673838516634,-0.007688994450107442,-0.6807,10,0.08841639019272124,1.8986134779509823e-05,Higher education values generally decrease predicted CHD output; lower values increase it.,5,5
+prevalentHyp,0.06781833003511317,-0.013010046986327998,1.0,4,0.17956132537384395,6.746961175048276e-25,Higher prevalentHyp values generally increase predicted CHD output; lower values decrease it.,6,-2
+glucose,0.06293911425617556,-0.006101294165108578,1.0,9,0.0895875215856079,0.0022548584418255967,Higher glucose values generally increase predicted CHD output; lower values decrease it.,7,2
+diaBP,0.02369029168285548,-0.006242826874342431,1.0,3,0.22394822006472492,1.9251333328343863e-15,Higher diaBP values generally increase predicted CHD output; lower values decrease it.,8,-5
+BPMeds,0.021151784633786357,0.0010461469988889758,1.0,7,0.10261520879921941,8.68142690356461e-09,Higher BPMeds values generally increase predicted CHD output; lower values decrease it.,9,-2
+diabetes,0.006873076837393835,0.002961146662221987,1.0,8,0.09632678556297715,5.053588124829158e-08,Higher diabetes values generally increase predicted CHD output; lower values decrease it.,10,-2
+prevalentStroke,0.005400633155275746,-0.00259154725839856,1.0,11,0.07839218004658548,0.00017373974042393612,Higher prevalentStroke values generally increase predicted CHD output; lower values decrease it.,11,0
+BMI,0.00019590798833194595,-3.698356912385381e-06,1.0,6,0.12121862587095245,2.040866370798568e-05,Higher BMI values generally increase predicted CHD output; lower values decrease it.,12,-6

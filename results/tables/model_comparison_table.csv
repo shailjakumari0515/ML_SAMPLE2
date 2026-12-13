@@ -1,0 +1,7 @@
+algorithm,feature_set,num_features,cv_roc_auc_mean,cv_roc_auc_std,cv_pr_auc_mean,cv_pr_auc_std,cv_recall_mean,cv_f1_mean,accuracy,precision,recall,f1_score,roc_auc,pr_auc
+Logistic Regression,All Features (Baseline),15,0.7323,0.036,0.3678,0.0511,0.6932,0.3935,0.6698,0.2557,0.6124,0.3607,0.6978,0.2931
+Random Forest,All Features (Baseline),15,0.7172,0.0384,0.3395,0.0456,0.6252,0.3675,0.6592,0.2351,0.5504,0.3295,0.6772,0.2828
+XGBoost,All Features (Baseline),15,0.7225,0.0396,0.3509,0.0472,0.6816,0.3749,0.658,0.2378,0.5659,0.3349,0.6798,0.2787
+Logistic Regression,Selected Features (Optimized),12,0.7275,0.0331,0.3513,0.0456,0.6738,0.3849,0.6498,0.2375,0.5891,0.3385,0.6882,0.2897
+Random Forest,Selected Features (Optimized),12,0.716,0.0363,0.3334,0.0411,0.633,0.3713,0.6604,0.2376,0.5581,0.3333,0.6713,0.2735
+XGBoost,Selected Features (Optimized),12,0.7207,0.0373,0.3365,0.039,0.6835,0.3727,0.6333,0.2324,0.6124,0.3369,0.678,0.2823

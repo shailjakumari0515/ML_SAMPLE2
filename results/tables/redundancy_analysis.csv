@@ -1,0 +1,8 @@
+feature_1,feature_2,primary_measure,association_value,abs_association,spearman_rho,pearson_r,spearman_p_value,redundancy_level,is_key_clinical_pair,clinical_explanation
+currentSmoker,cigsPerDay,Spearman rho (Point-Biserial equiv.),0.9332,0.9332,0.9332,0.7732,0.0,High Redundancy,True,Smoking status indicator directly gates daily cigarette count.
+sysBP,diaBP,Spearman rho,0.7847,0.7847,0.7847,0.7856,0.0,High Redundancy,True,Systolic and diastolic blood pressure measure arterial pressure concurrently.
+prevalentHyp,sysBP,Spearman rho (Point-Biserial equiv.),0.6962,0.6962,0.6962,0.6978,0.0,Moderate Redundancy,True,Baseline hypertension diagnosis reflects elevated systolic blood pressure.
+prevalentHyp,diaBP,Spearman rho (Point-Biserial equiv.),0.614,0.614,0.614,0.6177,0.0,Moderate Redundancy,True,Baseline hypertension diagnosis reflects elevated diastolic blood pressure.
+age,sysBP,Spearman rho,0.39,0.39,0.39,0.3918,1.2025091774131266e-123,Low / Mild Overlap,True,Arterial stiffness typically increases systolic pressure with age.
+BPMeds,prevalentHyp,Cramer's V,0.2567,0.2567,0.2567,0.2567,1.631874437838085e-51,Low / Mild Overlap,True,Antihypertensive medication use occurs predominantly among hypertensive participants.
+diabetes,glucose,Spearman rho (Point-Biserial equiv.),0.2213,0.2213,0.2213,0.6181,2.1714423545992955e-35,Low / Mild Overlap,True,Diabetes diagnosis is clinically coupled with elevated serum glucose.

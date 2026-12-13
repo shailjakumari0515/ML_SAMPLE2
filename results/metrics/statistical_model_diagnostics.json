@@ -1,0 +1,13 @@
+{
+  "n_observations_train": 3392,
+  "converged": true,
+  "pseudo_r2_mcfadden": 0.12217745630176968,
+  "llr_p_value": 1.183736070796829e-64,
+  "aic": 2572.098604516492,
+  "bic": 2682.423754460904,
+  "log_likelihood": -1268.049302258246,
+  "condition_number": 322.29010849712904,
+  "max_vif": 3.785,
+  "alpha": 0.05,
+  "causality_disclaimer": "All regression coefficients and odds ratios reflect statistical associations observed in the Framingham cohort training subset and do not establish causal effects."
+}
